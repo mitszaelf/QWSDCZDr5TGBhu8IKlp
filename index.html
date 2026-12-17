@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#110C18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GiMi">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>GiMi</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+html,body{margin:0;height:100%;background:#110C18;overflow:hidden}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;padding-top:env(safe-area-inset-top);box-sizing:border-box;background:#110C18}
+#abrir{position:fixed;left:50%;bottom:40px;transform:translateX(-50%);display:none;background:#8B3DFF;color:#fff;font:700 16px system-ui,sans-serif;padding:14px 22px;border-radius:16px;text-decoration:none}
+</style>
+</head>
+<body>
+<!-- Link do app GiMi (Apps Script) -->
+<iframe id="app" title="GiMi" src="https://script.google.com/macros/s/AKfycbzlVuqze4aegv-SrcVdPkcxNKqfqNlLRmrqTjQHj_1aAFBnW01k5qHJC3mBrNJLPAb6/exec" allow="camera; clipboard-write"></iframe>
+<a id="abrir" href="https://script.google.com/macros/s/AKfycbzlVuqze4aegv-SrcVdPkcxNKqfqNlLRmrqTjQHj_1aAFBnW01k5qHJC3mBrNJLPAb6/exec">Abrir o GiMi</a>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+// Se o app não carregar dentro da capa em 12 s, mostra um botão para abrir direto.
+setTimeout(function () { document.getElementById('abrir').style.display = 'block'; }, 12000);
+document.getElementById('app').addEventListener('load', function () { document.getElementById('abrir').style.display = 'none'; });
+</script>
+</body>
+</html>
