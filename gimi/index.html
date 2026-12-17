@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3F4F8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GiMi">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>GiMi</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+html,body{margin:0;height:100%;background:#F3F4F8;overflow:hidden}
+iframe{position:fixed;left:0;right:0;bottom:0;top:env(safe-area-inset-top);width:100%;height:calc(100% - env(safe-area-inset-top));border:0;background:#F3F4F8}
+</style>
+</head>
+<body>
+<iframe id="app" title="GiMi" src="https://script.google.com/macros/s/AKfycbzlVuqze4aegv-SrcVdPkcxNKqfqNlLRmrqTjQHj_1aAFBnW01k5qHJC3mBrNJLPAb6/exec" allow="clipboard-write"></iframe>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+</script>
+</body>
+</html>

@@ -2,26 +2,17 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F3F4F8">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="GiMi">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<title>GiMi</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Apps</title>
 <style>
-html,body{margin:0;height:100%;background:#F3F4F8;overflow:hidden}
-iframe{position:fixed;left:0;right:0;bottom:0;top:env(safe-area-inset-top);width:100%;height:calc(100% - env(safe-area-inset-top));border:0;background:#F3F4F8}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#f6f1ec;font:600 18px system-ui,sans-serif}
+a{display:flex;align-items:center;gap:14px;width:260px;padding:14px;border-radius:20px;background:#fff;color:#222;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+img{width:56px;height:56px;border-radius:14px}
 </style>
 </head>
 <body>
-<iframe id="app" title="GiMi" src="https://script.google.com/macros/s/AKfycbzlVuqze4aegv-SrcVdPkcxNKqfqNlLRmrqTjQHj_1aAFBnW01k5qHJC3mBrNJLPAb6/exec" allow="clipboard-write"></iframe>
-<script>
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
-</script>
+<a href="gimi/"><img src="gimi/icon-192.png" alt="">GiMi</a>
+<a href="crema/"><img src="crema/icon-192.png" alt="">Crema</a>
 </body>
 </html>
