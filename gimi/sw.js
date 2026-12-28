@@ -1,5 +1,5 @@
 /* Guarda só o app (nenhum dado de vocês) para abrir na hora e sem internet. */
-const V='gimi-daadbddf06',ARQ=['./','app.js','app.css','fonte.woff2','manifest.webmanifest','icon-192.png','capa.webp'];
+const V='gimi-e85e8dc9c4',ARQ=['./','app.js','app.css','fonte.woff2','manifest.webmanifest','icon-192.png','capa.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(ARQ.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(K=>Promise.all(K.filter(k=>k.startsWith('gimi-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!u.href.startsWith(self.registration.scope))return;
